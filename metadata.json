@@ -1,0 +1,6 @@
+{
+  "name": "ShutterSync",
+  "description": "Professional secure photo backup from SD card to AWS S3, Dropbox and Google Photos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
